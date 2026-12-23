@@ -1,0 +1,38 @@
+======================================
+       SBPIPE AUTOMATED TEST
+======================================
+[1] Nap module
+[2] Chay cac testcase (stress 60 giay)
+========================================
+        SBPIPE AUTOMATED TEST
+========================================
+[PASS] TC01: FIFO read/write and DEV0/DEV1 isolation
+[PASS] TC02: lseek() returns ESPIPE
+[PASS] TC03: read() returns 0 when empty and no writer remains
+[PASS] TC04: O_NONBLOCK read/write return EAGAIN
+[PASS] TC05: invalid user pointers return EFAULT and preserve buffer
+[PASS] TC06: poll reports POLLIN/POLLOUT correctly
+[INFO] TC07 stress: 4 writers, 4 readers, 60 seconds
+[INFO] TC07 written=6404210, read=6404210 packets
+[INFO] TC07 writer 0: written=1603968, read=1603968
+[INFO] TC07 writer 1: written=1593582, read=1593582
+[INFO] TC07 writer 2: written=1606150, read=1606150
+[INFO] TC07 writer 3: written=1600510, read=1600510
+[PASS] TC07: 4W/4R stress, 64-byte atomic records, no loss/duplication/mixing
+[PASS] TC08: blocking read wakes when data arrives
+[PASS] TC09: blocking write wakes when reader frees space
+[PASS] TC10a: signal interrupts blocking read
+[PASS] TC10b: signal interrupts blocking write
+[PASS] TC10: signal interruption verified for read and write
+[PASS] TC11: partial write stores exactly the available 10 bytes
+========================================
+       ALL 11 TESTS PASSED
+========================================
+[3] Kiem tra rmmod khi dang mo file
+[PASS] rmmod bi tu choi khi file dang mo
+[PASS] Da go module thanh cong sau khi dong file
+[4] Kiem tra dmesg
+[PASS] dmesg khong co loi kernel
+======================================
+       ALL TESTS COMPLETED
+======================================
